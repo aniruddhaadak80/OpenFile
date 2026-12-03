@@ -1,0 +1,1 @@
+import{Ac as e,br as t,vr as n,wc as r,yr as i}from"./index-Bu6XNqYu.js";var a=e(r(),1);function o(){!i.current&&n();let[e]=(0,a.useState)(t.current);return e}export{o as t};

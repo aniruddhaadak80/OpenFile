@@ -1,0 +1,3 @@
+import{Ac as e,Or as t,wc as n}from"./index-Bu6XNqYu.js";import{m as r}from"./kit-B_k_ogze.js";import{a as i}from"./shell-BDl9dNuJ.js";import{i as a}from"./text-DR1xj83d.js";var o=e(n(),1),s=t();function c(){let[e,t]=r(`b11:roman`,`1994
+MMXXVI
+49`),n=(0,o.useMemo)(()=>a(e),[e]);return(0,s.jsxs)(`div`,{className:`space-y-4`,children:[(0,s.jsx)(`p`,{className:`text-sm text-muted`,children:`One number or numeral per line. Numbers 1 to 3999 become Roman numerals and numerals become numbers.`}),(0,s.jsx)(i,{input:e,setInput:t,output:n,outputLang:`generic`,outName:`roman.txt`,outMime:`text/plain`})]})}export{c as default};

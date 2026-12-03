@@ -1,0 +1,6 @@
+import{Ac as e,Ht as t,Or as n,wc as r}from"./index-Bu6XNqYu.js";import{m as i}from"./kit-B_k_ogze.js";import{a,i as o,t as s}from"./shell-BDl9dNuJ.js";import{n as c}from"./text-DR1xj83d.js";var l=e(r(),1),u=n();function d(){let[e,n]=i(`b11:dup`,`apple
+Apple
+banana
+apple
+
+cherry`),[r,d]=i(`b11:dup:ic`,!0),[f,p]=i(`b11:dup:tr`,!0),[m,h]=i(`b11:dup:de`,!1),[g,_]=i(`b11:dup:od`,!1),v=(0,l.useMemo)(()=>c(e,{ignoreCase:r,trim:f,dropEmpty:m,onlyDuplicates:g}),[e,r,f,m,g]);return(0,u.jsxs)(`div`,{className:`space-y-4`,children:[(0,u.jsxs)(s,{children:[(0,u.jsx)(t,{checked:r,onChange:d,label:`Ignore case`}),(0,u.jsx)(t,{checked:f,onChange:p,label:`Trim spaces`}),(0,u.jsx)(t,{checked:m,onChange:h,label:`Drop empty lines`}),(0,u.jsx)(t,{checked:g,onChange:_,label:`Keep only repeated lines`})]}),(0,u.jsxs)(o,{kind:`info`,children:[v.removed,` line`,v.removed===1?``:`s`,` removed`]}),(0,u.jsx)(a,{input:e,setInput:n,output:v.text,outputLang:`generic`,outName:`unique.txt`,outMime:`text/plain`,accept:`.txt,.csv,.log,text/*`})]})}export{d as default};

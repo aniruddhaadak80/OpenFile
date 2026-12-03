@@ -1,0 +1,1 @@
+var e=`/OpenFile/assets/index-B18ACcgP.json`;export{e as default};

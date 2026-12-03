@@ -1,0 +1,1 @@
+import{t as e}from"./maker-Bpjv-psQ.js";import{Or as t}from"./index-Bu6XNqYu.js";var n=t();function r(){return(0,n.jsx)(e,{fmt:`apng`,title:`APNG`})}export{r as default};
